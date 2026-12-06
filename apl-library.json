@@ -1,0 +1,20 @@
+{
+  "name": "rake_nltk",
+  "package": "rake-nltk",
+  "version": "1.0.0",
+  "title": "مكتبة rake_nltk — مكتبة rake_nltk للغة APL للغة APL",
+  "description": "مكتبة rake_nltk للغة APL. كلمات عربية للغة APL تلف حزمة rake_nltk.",
+  "entry": "rake_nltk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "rake-nltk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "rake_nltk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-rake_nltk"
+}
